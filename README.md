@@ -4,8 +4,9 @@ Simple utilities for analyzing Bradford assay plate-reader data with explicit ha
 
 ## Quick start
 
-duplicate this colab notebook and upload your Excel file!
+Duplicate this colab notebook and upload your Excel file!
 
+https://colab.research.google.com/drive/1lQijSVx6SkmNUq7NUnjCXzVIORK-YXHZ?usp=sharing
 
 
 
